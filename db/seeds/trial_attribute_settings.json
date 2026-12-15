@@ -14,6 +14,6 @@
   { "attribute_name": "Interventions", "attribute_key": "interventions", "attribute_label": "Interventions:", "display_if_null_on_list": false, "display_if_null_on_show": false },
   { "attribute_name": "Conditions", "attribute_key": "conditions", "attribute_label": "Conditions:", "display_if_null_on_list": false, "display_if_null_on_show": false },
   { "attribute_name": "Keywords", "attribute_key": "keywords", "attribute_label": "Keywords:", "display_if_null_on_list": false, "display_if_null_on_show": false },
-  { "attribute_name": "Sites", "attribute_key": "sites", "attribute_label": "Sites:", "display_on_show": false, "display_if_null_on_list": false, "display_if_null_on_list": false },
-  { "attribute_name": "Disease Sites", "attribute_key": "disease_sites", "attribute_label": "Disease Sites:", "display_on_show": false, "display_if_null_on_list": false, "display_if_null_on_list": false }
+  { "attribute_name": "Sites", "attribute_key": "sites", "attribute_label": "Sites:", "display_on_show": false, "display_if_null_on_list": false, "display_if_null_on_show": false },
+  { "attribute_name": "Disease Sites", "attribute_key": "disease_sites", "attribute_label": "Disease Sites:", "display_on_show": false, "display_if_null_on_list": false, "display_if_null_on_show": false }
 ]
