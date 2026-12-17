@@ -1,4 +1,5 @@
-<h3>Edit Trial</h3>
+<% content_for :title, "Edit Trial" %>
+<h1>Edit Trial</h1>
 <p class="lead"><%= @trial.display_title %></p>
 <%= simple_form_for @trial, url: researcher_path, method: :put do |f| %>
   <% if f.object.simple_description_from_source.blank? %>
