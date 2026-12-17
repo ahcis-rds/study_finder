@@ -1,7 +1,8 @@
+<% content_for :title, "Sign In" %>
 <div class="sign-in-container">
   <div class="sign-in-content">
     <i class="bi bi-person-fill"></i>
-    <h2>Sign in</h2>
+    <h1>Sign in</h1>
 
     <%= simple_form_for @user, url: sessions_path do |f| %>
       <div class="form-inputs">

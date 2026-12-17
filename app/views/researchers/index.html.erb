@@ -1,4 +1,6 @@
+<% content_for :title, "Researchers" %>
 <div class="content researchers">
+  <h1 class="visually-hidden">Researchers</h1>
   <%= @system_info.researcher_description.html_safe unless @system_info.researcher_description.nil? %>
   <%#= link_to 'Lookup/Edit Study Information', search_trials_researchers_path, class: 'btn btn-school' %>
 </div>
